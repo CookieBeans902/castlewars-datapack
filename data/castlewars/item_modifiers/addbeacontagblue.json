@@ -1,0 +1,7 @@
+[
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{CanPlaceOn:[\"minecraft:blue_wool\"],HideFlags:28}"
+  }
+]
+

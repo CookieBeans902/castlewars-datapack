@@ -1,0 +1,2 @@
+execute if score $timer Time matches 12001 run function castlewars:start
+execute unless score $timer Time matches 12001 run tellraw @a ["",{"text":"[Castle","bold":true,"color":"blue"},{"text":"Wars] ","bold":true,"color":"red"},{"text":"The current game of ","bold":true,"color":"green"},{"text":"Castle","bold":true,"color":"blue"},{"text":"Wars ","bold":true,"color":"red"},{"text":"has ended. You may now start a new game!","bold":true,"color":"green"}]

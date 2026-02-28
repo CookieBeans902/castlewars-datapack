@@ -1,0 +1,6 @@
+[
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{CanDestroy:[\"minecraft:beacon\"],display:{Name:'{\"text\":\"Beacon Destroyer\",\"color\":\"#7B24FF\",\"bold\":true}',Lore:['{\"text\":\"Use this to destroy beacons!\",\"color\":\"dark_purple\",\"italic\":true}']},HideFlags:15,Unbreakable:1b,Enchantments:[{id:\"minecraft:vanishing_curse\",lvl:1s}]}"
+  }
+]

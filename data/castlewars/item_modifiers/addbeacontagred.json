@@ -1,0 +1,6 @@
+[
+  {
+    "function": "minecraft:set_nbt",
+    "tag": "{CanPlaceOn:[\"minecraft:red_wool\"],HideFlags:28}"
+  }
+]
